@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
@@ -1290,7 +1291,7 @@
                                 <div>
                                     <p class="text-xs font-bold text-slate-800">Alamat Studio &amp; Kantor Konsultan</p>
                                     <p class="text-xs text-slate-600 mt-0.5 leading-relaxed">
-                                        Jl. Ahmad Yani No. 88, Gedung Graha Teknik Lt. 2, Samarinda, Kalimantan Timur 75117
+                                        Kampus Universitas Muhammadiyah Kalimantan Timur
                                     </p>
                                 </div>
                             </div>
@@ -1301,7 +1302,9 @@
                                 </div>
                                 <div>
                                     <p class="text-xs font-bold text-slate-800">WhatsApp &amp; Hotline Teknis</p>
-                                    <p class="text-xs text-slate-600 mt-0.5">+62 812-5400-8899 (Fast Response Konsultasi)</p>
+                                    <p class="text-xs text-slate-600 mt-0.5">
+                                        <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" class="hover:text-terra-600 font-semibold transition-colors">081234567890</a> (Fast Response Konsultasi)
+                                    </p>
                                 </div>
                             </div>
 
@@ -1359,7 +1362,7 @@
                     </div>
                     <div>
                         <p class="font-heading font-extrabold text-sm text-slate-800">CONSULT ENGINEERING SKETCH</p>
-                        <p class="text-xs text-slate-500">AutoCAD • Revit • Civil 3D • SAP2000 • SketchUp</p>
+                        <p class="text-xs text-slate-500">Kampus Universitas Muhammadiyah Kalimantan Timur • Telp/WA: 081234567890</p>
                     </div>
                 </div>
 
